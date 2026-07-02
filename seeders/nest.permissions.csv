@@ -1,0 +1,34 @@
+_id,name,apiPath,method,module,createdAt,updatedAt,isDeleted,updatedBy._id,updatedBy.email,createdBy._id,createdBy.email,deletedAt,__v
+648ab415f4328bd3153ee211,Get Company with paginate,/api/v1/companies,GET,COMPANIES,2023-06-15T06:47:49.369Z,2023-06-15T06:54:05.131Z,false,647b5108a8a243e8191855b5,hoidanit@gmail.com,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ab436f4328bd3153ee216,Create Company,/api/v1/companies,POST,COMPANIES,2023-06-15T06:48:22.224Z,2023-06-15T06:48:22.224Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ab4d5f4328bd3153ee21b,Update Company,/api/v1/companies/:id,PATCH,COMPANIES,2023-06-15T06:51:01.241Z,2023-06-15T06:51:01.241Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ab4ebf4328bd3153ee220,Delete Company,/api/v1/companies/:id,DELETE,COMPANIES,2023-06-15T06:51:23.973Z,2023-06-15T06:51:23.973Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ab5a8072f2a2ef910638d,Get Company by id,/api/v1/companies/:id,GET,COMPANIES,2023-06-15T06:54:32.799Z,2023-06-15T06:54:32.799Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ab6d3fa16b294212e4033,Create User,/api/v1/users,POST,USERS,2023-06-15T06:59:31.898Z,2023-06-15T06:59:31.898Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ab6e7fa16b294212e4038,Get User by Id,/api/v1/users/:id,GET,USERS,2023-06-15T06:59:51.041Z,2023-06-15T06:59:51.041Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ab6fdfa16b294212e403d,Get User with paginate,/api/v1/users,GET,USERS,2023-06-15T07:00:13.364Z,2023-06-15T07:00:13.364Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ab719fa16b294212e4042,Update User,/api/v1/users/:id,PATCH,USERS,2023-06-15T07:00:41.934Z,2023-06-15T07:00:41.934Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ab728fa16b294212e4047,Delete User,/api/v1/users/:id,DELETE,USERS,2023-06-15T07:00:56.274Z,2023-06-15T07:00:56.274Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ab750fa16b294212e404c,Upload Single File,/api/v1/files/upload,POST,FILES,2023-06-15T07:01:36.923Z,2023-06-15T07:01:36.923Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad488dafdb9754f40b846,Create a Job,/api/v1/jobs,POST,JOBS,2023-06-15T09:06:16.508Z,2023-06-15T09:06:16.508Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad499dafdb9754f40b84b,Get a job by id,/api/v1/jobs/:id,GET,JOBS,2023-06-15T09:06:33.697Z,2023-06-15T09:06:33.697Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad4a6dafdb9754f40b850,Update a Job,/api/v1/jobs/:id,PATCH,JOBS,2023-06-15T09:06:46.085Z,2023-06-15T09:06:46.085Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad4ccdafdb9754f40b859,Get Job with paginate,/api/v1/jobs,GET,JOBS,2023-06-15T09:07:24.175Z,2023-06-15T09:07:24.175Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad4d9dafdb9754f40b85e,Delete a Job,/api/v1/jobs/:id,DELETE,JOBS,2023-06-15T09:07:37.896Z,2023-06-15T09:07:37.896Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad4fedafdb9754f40b863,Create a Resume,/api/v1/resumes,POST,RESUMES,2023-06-15T09:08:14.659Z,2023-06-15T09:08:14.659Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad511dafdb9754f40b868,Fetch resume with paginate,/api/v1/resumes,GET,RESUMES,2023-06-15T09:08:33.395Z,2023-06-15T09:08:33.395Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad522dafdb9754f40b86d,Get resume by id,/api/v1/resumes/:id,GET,RESUMES,2023-06-15T09:08:50.801Z,2023-06-15T09:08:50.801Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad53bdafdb9754f40b872,Delete a resume,/api/v1/resumes/:id,DELETE,RESUMES,2023-06-15T09:09:15.785Z,2023-06-15T09:09:15.785Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad555dafdb9754f40b877,Update resume status,/api/v1/resumes/:id,PATCH,RESUMES,2023-06-15T09:09:41.694Z,2023-06-15T09:09:41.694Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad56ddafdb9754f40b87c,Fetch resumes by user,/api/v1/resumes/by-user,POST,RESUMES,2023-06-15T09:10:05.961Z,2023-06-15T09:10:05.961Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad59adafdb9754f40b881,Create a permission,/api/v1/permissions,POST,PERMISSIONS,2023-06-15T09:10:50.946Z,2023-06-15T09:10:50.946Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad5aedafdb9754f40b886,Fetch Permission with paginate,/api/v1/permissions,GET,PERMISSIONS,2023-06-15T09:11:10.914Z,2023-06-15T09:11:10.914Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad5c5dafdb9754f40b88b,Fetch permission by id,/api/v1/permissions/:id,GET,PERMISSIONS,2023-06-15T09:11:33.234Z,2023-06-15T09:11:33.234Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad5d4dafdb9754f40b890,Update a permission,/api/v1/permissions/:id,PATCH,PERMISSIONS,2023-06-15T09:11:48.081Z,2023-06-15T09:11:48.081Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad5ebdafdb9754f40b895,Delete a permission,/api/v1/permissions/:id,DELETE,PERMISSIONS,2023-06-15T09:12:11.323Z,2023-06-15T09:12:11.323Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad613dafdb9754f40b89a,Create Role,/api/v1/roles,POST,ROLES,2023-06-15T09:12:51.974Z,2023-06-15T09:12:51.974Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad622dafdb9754f40b89f,Fetch roles with paginate,/api/v1/roles,GET,ROLES,2023-06-15T09:13:06.618Z,2023-06-15T09:13:06.618Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad630dafdb9754f40b8a6,Fetch role by id,/api/v1/roles/:id,GET,ROLES,2023-06-15T09:13:20.853Z,2023-06-15T09:13:20.853Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad640dafdb9754f40b8ab,Update Role,/api/v1/roles/:id,PATCH,ROLES,2023-06-15T09:13:36.836Z,2023-06-15T09:13:36.836Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+648ad650dafdb9754f40b8b0,Delete a Role,/api/v1/roles/:id,DELETE,ROLES,2023-06-15T09:13:52.798Z,2023-06-15T09:13:52.798Z,false,,,647b5108a8a243e8191855b5,hoidanit@gmail.com,,0
+6a44c3b54cb1bbc0d7631415,SUBSCRIBERS,/api/v1/subscribers,GET,SUBSCRIBERS,2026-07-01T07:37:25.815Z,2026-07-01T07:37:25.815Z,false,,,6a438ca01b65656e6299484c,admin@gmail.com,,0

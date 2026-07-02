@@ -1,0 +1,2 @@
+_id,email,userId,url,status,companyId,jobId,history[0].status,history[0].updatedAt,history[0].updatedBy._id,history[0].updatedBy.email,isDeleted,createdBy._id,createdBy.email,deletedAt,createdAt,updatedAt,__v
+6a423fadf5833dc08cbd2304,cong@gmail.com,6a3f87a7be67aa172d8d6a29,aa,pending,64871701c7573fac797f83ea,6487e52ae263fe0b853d752a,pending,2026-06-29T09:49:33.752Z,6a3f87a7be67aa172d8d6a29,cong@gmail.com,false,6a3f87a7be67aa172d8d6a29,cong@gmail.com,,2026-06-29T09:49:33.761Z,2026-06-29T09:49:33.761Z,0
