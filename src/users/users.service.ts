@@ -1,6 +1,6 @@
 import { BadRequestException, Injectable } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
-import { compareSync, genSaltSync, hashSync } from 'bcryptjs';
+import { compare, genSaltSync, hashSync } from 'bcryptjs';
 import { Types } from 'mongoose';
 import { SoftDeleteModel } from 'soft-delete-plugin-mongoose';
 import { User, UserDocument } from 'src/users/schemas/user.schema';
@@ -195,8 +195,11 @@ export class UsersService {
       data: null,
     };
   }
-  checkPassword(password: string, hashPassword: string) {
-    return compareSync(password, hashPassword);
+  async checkPassword(
+    password: string,
+    hashPassword: string,
+  ): Promise<boolean> {
+    return compare(password, hashPassword);
   }
   updateRefreshToken(_id: string, refreshToken: string) {
     return this.userModel.updateOne({ _id }, { refreshToken });

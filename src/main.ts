@@ -1,3 +1,4 @@
+import 'tsconfig-paths/register';
 import { ValidationPipe, VersioningType } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { NestFactory, Reflector } from '@nestjs/core';
@@ -6,8 +7,8 @@ import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 import cookieParser from 'cookie-parser';
 import { join } from 'path';
 import { AppModule } from './app.module';
-import { JwtAuthGuard } from 'src/auth/jwt-auth.guard';
-import { TransformInterceptor } from 'src/core/transform.interceptor';
+import { JwtAuthGuard } from './auth/jwt-auth.guard';
+import { TransformInterceptor } from './core/transform.interceptor';
 
 async function bootstrap() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule);
@@ -67,6 +68,6 @@ async function bootstrap() {
     },
   });
 
-  await app.listen(port);
+  await app.listen(port ?? 3000);
 }
 bootstrap();

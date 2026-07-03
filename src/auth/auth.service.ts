@@ -17,11 +17,14 @@ export class AuthService {
 
   async validateUser(username: string, pass: string): Promise<any> {
     const user = await this.usersService.findOne(username);
-    const isValidPassword = this.usersService.checkPassword(
+    if (!user) {
+      return null;
+    }
+    const isValidPassword = await this.usersService.checkPassword(
       pass,
       user.password,
     );
-    if (user && isValidPassword) {
+    if (isValidPassword) {
       const role = user.role as unknown as { _id: string; name: string };
       const temp = await this.roleService.findOne(role._id);
       const objUser = {
