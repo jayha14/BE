@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "installCommand": "npm ci",
+  "rewrites": [{ "source": "/(.*)", "destination": "/api" }],
+  "env": {
+    "NODE_OPTIONS": "--require ./register-paths.js"
+  }
+}
