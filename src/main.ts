@@ -1,12 +1,13 @@
 import 'reflect-metadata';
-import { ConfigService } from '@nestjs/config';
-import { createApp } from './create-app';
+import { NestFactory } from '@nestjs/core';
+import { NestExpressApplication } from '@nestjs/platform-express';
+import { AppModule } from './app.module';
+import { configureApp } from './configure-app';
 
 async function bootstrap() {
-  const app = await createApp();
-  const configService = app.get(ConfigService);
-  const port = configService.get<number>('PORT') ?? 3000;
-  await app.listen(port);
+  const app = await NestFactory.create<NestExpressApplication>(AppModule);
+  await configureApp(app);
+  await app.listen(process.env.PORT ?? 3000);
 }
 
 bootstrap().catch((error) => {
